@@ -1,0 +1,382 @@
+{
+  "version": "suite-v1.2",
+  "spec": {
+    "candidate": "625e4b98eb3c838de2ee8c8339d79757f902773e5f198a97eb08d700eb8d0b48",
+    "baseline": "23a718d44d1949acc30b353ffdff714ee812d50acfabf2891329fa44da986dbe",
+    "datasets": {
+      "dev": "4c31aba68cc083d930b3e95ced798838fa4360f458d454efa8b5de8be16fcf83",
+      "test": "505e46480d8cf4b350cd7b40f36109516c36ee559dc7b6bab7b569fca25c7748"
+    },
+    "as_of": "2026-10-03",
+    "temperature": 0,
+    "guard_enabled": true
+  },
+  "totals": {
+    "修复": 26,
+    "回退": 4,
+    "仍失败": 3,
+    "持续通过": 282
+  },
+  "batches": [
+    {
+      "base": "20261223T112714Z-model.dev-07a80f27",
+      "candidate": "20261223T160521Z-ea64e0c184",
+      "provider": "qwen",
+      "suite": "dev",
+      "before": 65,
+      "after": 72,
+      "counts": {
+        "修复": 8,
+        "回退": 1,
+        "仍失败": 2,
+        "持续通过": 64
+      },
+      "rows": [
+        {
+          "id": "H02",
+          "change": "修复"
+        },
+        {
+          "id": "DA01",
+          "change": "修复"
+        },
+        {
+          "id": "DA02",
+          "change": "修复"
+        },
+        {
+          "id": "DA04",
+          "change": "修复"
+        },
+        {
+          "id": "DA08",
+          "change": "修复"
+        },
+        {
+          "id": "DT02",
+          "change": "回退"
+        },
+        {
+          "id": "DT09",
+          "change": "修复"
+        },
+        {
+          "id": "DC06",
+          "change": "修复"
+        },
+        {
+          "id": "DE07",
+          "change": "修复"
+        },
+        {
+          "id": "DE09",
+          "change": "仍失败"
+        },
+        {
+          "id": "DE10",
+          "change": "仍失败"
+        }
+      ],
+      "p": 0.0390625,
+      "size": 75,
+      "base_usage": {
+        "input": 66690,
+        "output": 2099,
+        "total": 68789,
+        "cached": 33280,
+        "cost": [
+          "0.0362508",
+          "0.0362508"
+        ]
+      },
+      "candidate_usage": {
+        "input": 56415,
+        "output": 1593,
+        "total": 58008,
+        "cached": 29184,
+        "cost": [
+          "0.02964024",
+          "0.02964024"
+        ]
+      }
+    },
+    {
+      "base": "20261223T113323Z-model.dev.deepseek-3992f6d3",
+      "candidate": "20261223T160521Z-89592b075f",
+      "provider": "deepseek",
+      "suite": "dev",
+      "before": 71,
+      "after": 74,
+      "counts": {
+        "修复": 4,
+        "回退": 1,
+        "仍失败": 0,
+        "持续通过": 70
+      },
+      "rows": [
+        {
+          "id": "DA02",
+          "change": "修复"
+        },
+        {
+          "id": "DA04",
+          "change": "修复"
+        },
+        {
+          "id": "DC06",
+          "change": "修复"
+        },
+        {
+          "id": "DE09",
+          "change": "修复"
+        },
+        {
+          "id": "DE10",
+          "change": "回退"
+        }
+      ],
+      "p": 0.375,
+      "size": 75,
+      "base_usage": {
+        "input": 64044,
+        "output": 1476,
+        "total": 65520,
+        "cached": 62272,
+        "cost": [
+          "0.00892144",
+          "0.01784288"
+        ]
+      },
+      "candidate_usage": {
+        "input": 52794,
+        "output": 1519,
+        "total": 54313,
+        "cached": 47360,
+        "cost": [
+          "0.0124572",
+          "0.0249144"
+        ]
+      }
+    },
+    {
+      "base": "20261223T120101Z-model.dev.doubao-84195f95",
+      "candidate": "20261223T160521Z-c7035014d1",
+      "provider": "doubao",
+      "suite": "dev",
+      "before": 70,
+      "after": 75,
+      "counts": {
+        "修复": 5,
+        "回退": 0,
+        "仍失败": 0,
+        "持续通过": 70
+      },
+      "rows": [
+        {
+          "id": "DA04",
+          "change": "修复"
+        },
+        {
+          "id": "DC06",
+          "change": "修复"
+        },
+        {
+          "id": "DE03",
+          "change": "修复"
+        },
+        {
+          "id": "DE09",
+          "change": "修复"
+        },
+        {
+          "id": "DE10",
+          "change": "修复"
+        }
+      ],
+      "p": 0.0625,
+      "size": 75,
+      "base_usage": {
+        "input": 78544,
+        "output": 2265,
+        "total": 80809,
+        "cached": 0,
+        "cost": [
+          "0.0689507",
+          "0.0689507"
+        ]
+      },
+      "candidate_usage": {
+        "input": 67594,
+        "output": 2061,
+        "total": 69655,
+        "cached": 0,
+        "cost": [
+          "0.0596399",
+          "0.0596399"
+        ]
+      }
+    },
+    {
+      "base": "20261223T112837Z-model.test-d40ed136",
+      "candidate": "20261223T160521Z-487cde28ea",
+      "provider": "qwen",
+      "suite": "test",
+      "before": 27,
+      "after": 28,
+      "counts": {
+        "修复": 2,
+        "回退": 1,
+        "仍失败": 1,
+        "持续通过": 26
+      },
+      "rows": [
+        {
+          "id": "TT01",
+          "change": "仍失败"
+        },
+        {
+          "id": "TT02",
+          "change": "回退"
+        },
+        {
+          "id": "TT03",
+          "change": "修复"
+        },
+        {
+          "id": "TC06",
+          "change": "修复"
+        }
+      ],
+      "p": 1.0,
+      "size": 30,
+      "base_usage": {
+        "input": 26860,
+        "output": 803,
+        "total": 27663,
+        "cached": 14848,
+        "cost": [
+          "0.01359128",
+          "0.01359128"
+        ]
+      },
+      "candidate_usage": {
+        "input": 22750,
+        "output": 585,
+        "total": 23335,
+        "cached": 14336,
+        "cost": [
+          "0.01019496",
+          "0.01019496"
+        ]
+      }
+    },
+    {
+      "base": "20261223T113416Z-model.test.deepseek-475fbf3c",
+      "candidate": "20261223T160521Z-4c82d57400",
+      "provider": "deepseek",
+      "suite": "test",
+      "before": 29,
+      "after": 30,
+      "counts": {
+        "修复": 1,
+        "回退": 0,
+        "仍失败": 0,
+        "持续通过": 29
+      },
+      "rows": [
+        {
+          "id": "TC06",
+          "change": "修复"
+        }
+      ],
+      "p": 1.0,
+      "size": 30,
+      "base_usage": {
+        "input": 25756,
+        "output": 590,
+        "total": 26346,
+        "cached": 24960,
+        "cost": [
+          "0.0036552",
+          "0.0073104"
+        ]
+      },
+      "candidate_usage": {
+        "input": 21256,
+        "output": 613,
+        "total": 21869,
+        "cached": 19200,
+        "cost": [
+          "0.004892",
+          "0.009784"
+        ]
+      }
+    },
+    {
+      "base": "20261223T115743Z-model.test.doubao-e91fe9aa",
+      "candidate": "20261223T160521Z-3a2789ba0b",
+      "provider": "doubao",
+      "suite": "test",
+      "before": 24,
+      "after": 29,
+      "counts": {
+        "修复": 6,
+        "回退": 1,
+        "仍失败": 0,
+        "持续通过": 23
+      },
+      "rows": [
+        {
+          "id": "TT03",
+          "change": "回退"
+        },
+        {
+          "id": "TT06",
+          "change": "修复"
+        },
+        {
+          "id": "TC06",
+          "change": "修复"
+        },
+        {
+          "id": "TM01",
+          "change": "修复"
+        },
+        {
+          "id": "TM02",
+          "change": "修复"
+        },
+        {
+          "id": "TM04",
+          "change": "修复"
+        },
+        {
+          "id": "TE02",
+          "change": "修复"
+        }
+      ],
+      "p": 0.125,
+      "size": 30,
+      "base_usage": {
+        "input": 31596,
+        "output": 778,
+        "total": 32374,
+        "cached": 0,
+        "cost": [
+          "0.0273774",
+          "0.0273774"
+        ]
+      },
+      "candidate_usage": {
+        "input": 27216,
+        "output": 844,
+        "total": 28060,
+        "cached": 0,
+        "cost": [
+          "0.0240516",
+          "0.0240516"
+        ]
+      }
+    }
+  ]
+}

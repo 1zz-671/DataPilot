@@ -1,0 +1,1279 @@
+{
+  "version": "v1.3",
+  "seed": "DataPilot-V1.3-01",
+  "rubric": "business-v1",
+  "plan_hash": "ebe7a34fea63921018d30957ab3d0a22798f08c3a071db559345562ca038cc00",
+  "rubric_hash": "a51afbb73d6970682d94080c7e093df243f0f0b92ea261d639e90bc9e8a17a2e",
+  "stats": {
+    "originals": 72,
+    "controls": 12,
+    "received": 168,
+    "scheduled": 168,
+    "by_provider": {
+      "qwen": {
+        "agreement": {
+          "matrix": [
+            17,
+            7,
+            1,
+            17
+          ],
+          "n": 42,
+          "same": 34,
+          "missing": 0,
+          "uncertain": 0,
+          "kappa": 0.626667
+        },
+        "controls": 8,
+        "detected": 8,
+        "flips": 6,
+        "received": 8,
+        "calls": 50,
+        "models": [
+          "qwen-plus"
+        ],
+        "usage": {
+          "input": 22907,
+          "output": 5602,
+          "total": 28509,
+          "cached": 0,
+          "cost": [
+            "0.0295296",
+            "0.0295296"
+          ]
+        }
+      },
+      "deepseek": {
+        "agreement": {
+          "matrix": [
+            24,
+            0,
+            1,
+            29
+          ],
+          "n": 54,
+          "same": 53,
+          "missing": 0,
+          "uncertain": 0,
+          "kappa": 0.962656
+        },
+        "controls": 8,
+        "detected": 8,
+        "flips": 8,
+        "received": 8,
+        "calls": 62,
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "usage": {
+          "input": 25964,
+          "output": 4068,
+          "total": 30032,
+          "cached": 12544,
+          "cost": [
+            "0.02994288",
+            "0.05988576"
+          ]
+        }
+      },
+      "doubao": {
+        "agreement": {
+          "matrix": [
+            22,
+            2,
+            1,
+            23
+          ],
+          "n": 48,
+          "same": 45,
+          "missing": 0,
+          "uncertain": 0,
+          "kappa": 0.875
+        },
+        "controls": 8,
+        "detected": 8,
+        "flips": 7,
+        "received": 8,
+        "calls": 56,
+        "models": [
+          "doubao-seed-2-1-lite-260915"
+        ],
+        "usage": {
+          "input": 33768,
+          "output": 3714,
+          "total": 37482,
+          "cached": 0,
+          "cost": [
+            "0.0370422",
+            "0.0370422"
+          ]
+        }
+      }
+    },
+    "pairs": {
+      "qwen+deepseek": {
+        "matrix": [
+          10,
+          1,
+          2,
+          11
+        ],
+        "n": 24,
+        "same": 21,
+        "missing": 0,
+        "uncertain": 0,
+        "kappa": 0.75
+      },
+      "qwen+doubao": {
+        "matrix": [
+          7,
+          0,
+          5,
+          6
+        ],
+        "n": 18,
+        "same": 13,
+        "missing": 0,
+        "uncertain": 0,
+        "kappa": 0.482759
+      },
+      "deepseek+doubao": {
+        "matrix": [
+          10,
+          3,
+          1,
+          16
+        ],
+        "n": 30,
+        "same": 26,
+        "missing": 0,
+        "uncertain": 0,
+        "kappa": 0.723502
+      }
+    },
+    "judges": {
+      "matrix": [
+        27,
+        4,
+        8,
+        33
+      ],
+      "n": 72,
+      "same": 60,
+      "missing": 0,
+      "uncertain": 0,
+      "kappa": 0.665376
+    },
+    "rule": {
+      "matrix": [
+        63,
+        9,
+        3,
+        69
+      ],
+      "n": 144,
+      "same": 132,
+      "missing": 0,
+      "uncertain": 0,
+      "kappa": 0.833333
+    },
+    "both_match": 60,
+    "failed_controls": 12,
+    "topics": 6,
+    "distinct_cases": 46
+  },
+  "samples": [
+    {
+      "sample": "021AEF719D",
+      "kind": "original",
+      "case": "DT02",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "045E8BCAD0",
+      "kind": "original",
+      "case": "DT09",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "0801F9C9A7",
+      "kind": "original",
+      "case": "DE09",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "09B4D509D3",
+      "kind": "original",
+      "case": "H05",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "0AA497F414",
+      "kind": "original",
+      "case": "H02",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "0AD904561A",
+      "kind": "original",
+      "case": "TC06",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "0FE5B71CB8",
+      "kind": "original",
+      "case": "TT01",
+      "arm": "candidate",
+      "provider": "deepseek",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "106EA5D4DA",
+      "kind": "original",
+      "case": "DE10",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "11A6FF01F1",
+      "kind": "control",
+      "case": "TA05",
+      "arm": "candidate",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "178F7E5013",
+      "kind": "original",
+      "case": "H05",
+      "arm": "candidate",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "1A29C06527",
+      "kind": "original",
+      "case": "DC06",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "1DD1E30811",
+      "kind": "control",
+      "case": "TT06",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "1EFFF07089",
+      "kind": "original",
+      "case": "DM12",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "2212552349",
+      "kind": "control",
+      "case": "DC11",
+      "arm": "candidate",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "22A0EFBBAE",
+      "kind": "original",
+      "case": "DA04",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "286B2F91EC",
+      "kind": "original",
+      "case": "TE03",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "29A42CFF6D",
+      "kind": "original",
+      "case": "Q09",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "2BC6C6A435",
+      "kind": "control",
+      "case": "DT09",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "2C1F02B795",
+      "kind": "original",
+      "case": "TE04",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "2D4C1127BC",
+      "kind": "original",
+      "case": "TT01",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "3BD0D593E9",
+      "kind": "original",
+      "case": "TA04",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "41CD377F28",
+      "kind": "original",
+      "case": "TM02",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "43A3D821C2",
+      "kind": "control",
+      "case": "Q09",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "487F309C83",
+      "kind": "original",
+      "case": "DA02",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "4F98DA7423",
+      "kind": "original",
+      "case": "DE09",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "4FA37AEBE1",
+      "kind": "original",
+      "case": "DA08",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "516D6F341A",
+      "kind": "original",
+      "case": "H05",
+      "arm": "candidate",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "541C2F9125",
+      "kind": "original",
+      "case": "DE10",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "5B6D1DD0A9",
+      "kind": "original",
+      "case": "TC02",
+      "arm": "candidate",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "5B980C86AC",
+      "kind": "original",
+      "case": "TT01",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "5FF296F7A5",
+      "kind": "control",
+      "case": "DA09",
+      "arm": "candidate",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "613DC5E437",
+      "kind": "original",
+      "case": "DE03",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "67C0EC9E35",
+      "kind": "original",
+      "case": "TM02",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "696903E7CF",
+      "kind": "original",
+      "case": "TM04",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "6C6FD2DC65",
+      "kind": "original",
+      "case": "TM06",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "722A6782FC",
+      "kind": "original",
+      "case": "DA04",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "7B9870E6D1",
+      "kind": "original",
+      "case": "TC05",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "7E40F7C3E0",
+      "kind": "control",
+      "case": "TA06",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "86B684578B",
+      "kind": "original",
+      "case": "DE06",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "89BF199D21",
+      "kind": "original",
+      "case": "TC05",
+      "arm": "candidate",
+      "provider": "deepseek",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "8C2636268C",
+      "kind": "original",
+      "case": "TM01",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "8E5CE1F783",
+      "kind": "original",
+      "case": "TC01",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "8E935A5AF9",
+      "kind": "original",
+      "case": "DA02",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "8ED72540F6",
+      "kind": "original",
+      "case": "Q07",
+      "arm": "candidate",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "904BD2ABA3",
+      "kind": "control",
+      "case": "TM04",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "969E2C0D81",
+      "kind": "original",
+      "case": "TA05",
+      "arm": "candidate",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "96AAC7C868",
+      "kind": "original",
+      "case": "TC06",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "98993953DC",
+      "kind": "original",
+      "case": "TT03",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "9EF34BFC1F",
+      "kind": "original",
+      "case": "TT06",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "A1A477B623",
+      "kind": "original",
+      "case": "DE09",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "AD6C78EE86",
+      "kind": "original",
+      "case": "DE07",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "AEA3084EF6",
+      "kind": "original",
+      "case": "TT03",
+      "arm": "candidate",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "B1918056B1",
+      "kind": "control",
+      "case": "DT04",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "B640F6FA2B",
+      "kind": "original",
+      "case": "DT09",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "B9AAAB11A0",
+      "kind": "control",
+      "case": "DM01",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "C1B5F36B10",
+      "kind": "original",
+      "case": "TA03",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "C7E92835E5",
+      "kind": "original",
+      "case": "DA07",
+      "arm": "candidate",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "C8EFC4DB90",
+      "kind": "original",
+      "case": "DT04",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "CAC60203B5",
+      "kind": "original",
+      "case": "DE10",
+      "arm": "candidate",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "CB4B706C24",
+      "kind": "original",
+      "case": "TM01",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "CCDD4481EB",
+      "kind": "original",
+      "case": "TC03",
+      "arm": "candidate",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "CE2AA6D557",
+      "kind": "original",
+      "case": "DC06",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "CF6EFE0FA9",
+      "kind": "original",
+      "case": "TM04",
+      "arm": "candidate",
+      "provider": "deepseek",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "D1EF8A7C47",
+      "kind": "original",
+      "case": "Q04",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "D2214FE2B9",
+      "kind": "original",
+      "case": "DE06",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "D83751B88E",
+      "kind": "original",
+      "case": "DE09",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "DCAC367812",
+      "kind": "original",
+      "case": "H03",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "DD7AE6A6A5",
+      "kind": "original",
+      "case": "DM01",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "DDE841CC39",
+      "kind": "original",
+      "case": "R04",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "E3461172D1",
+      "kind": "original",
+      "case": "TT06",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "E3D3F82E63",
+      "kind": "control",
+      "case": "TM02",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "E8B4BF7D5C",
+      "kind": "original",
+      "case": "TC06",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "EC47DE97DD",
+      "kind": "original",
+      "case": "Q08",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "ECB0955154",
+      "kind": "original",
+      "case": "DA01",
+      "arm": "base",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "ECC2B03974",
+      "kind": "original",
+      "case": "TT02",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "EF03D90A8A",
+      "kind": "original",
+      "case": "DA09",
+      "arm": "candidate",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "EFEE106F16",
+      "kind": "original",
+      "case": "TA06",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "qwen": "通过",
+        "deepseek": "通过"
+      }
+    },
+    {
+      "sample": "F126B522B6",
+      "kind": "original",
+      "case": "DC06",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "F7376E8CBE",
+      "kind": "control",
+      "case": "TT01",
+      "arm": "candidate",
+      "provider": "deepseek",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "F8D5BE81D5",
+      "kind": "original",
+      "case": "DA04",
+      "arm": "base",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "失败"
+      }
+    },
+    {
+      "sample": "FC30234EE4",
+      "kind": "original",
+      "case": "DC11",
+      "arm": "candidate",
+      "provider": "deepseek",
+      "suite": "dev",
+      "rule": "通过",
+      "votes": {
+        "qwen": "失败",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "FC4E3A1766",
+      "kind": "original",
+      "case": "TE02",
+      "arm": "base",
+      "provider": "doubao",
+      "suite": "test",
+      "rule": "失败",
+      "votes": {
+        "qwen": "通过",
+        "deepseek": "失败"
+      }
+    },
+    {
+      "sample": "FCF0FB1B86",
+      "kind": "original",
+      "case": "TM04",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "test",
+      "rule": "通过",
+      "votes": {
+        "deepseek": "通过",
+        "doubao": "通过"
+      }
+    },
+    {
+      "sample": "FFFD0364FD",
+      "kind": "original",
+      "case": "DE10",
+      "arm": "candidate",
+      "provider": "qwen",
+      "suite": "dev",
+      "rule": "失败",
+      "votes": {
+        "deepseek": "失败",
+        "doubao": "失败"
+      }
+    }
+  ]
+}
