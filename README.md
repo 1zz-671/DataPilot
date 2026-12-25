@@ -1,4 +1,4 @@
-# DataPilot Agent
+# DataPilot
 
 **中文** | [English](README.en.md)
 
