@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DataPilot · 独立盲评</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/audit.css" />
+    <script src="/blind.js" defer></script>
+  </head>
+  <body class="blind">
+    <header>
+      <b>DataPilot</b><i>/</i>独立盲评<span class="grow"></span><span id="progress"></span><b id="seat"></b>
+    </header>
+    <main>
+      <div class="blind-toolbar tools">
+        <button class="btn" id="last">上一条</button
+        ><select id="sample" aria-label="选择样本"></select
+        ><button class="btn" id="next">下一条</button><button class="link" id="todo">定位待标注</button>
+      </div>
+      <div class="card blind-body" id="material">正在读取评审材料…</div>
+      <form id="decision" class="card blind-body" hidden>
+        <h2>你的判断</h2>
+        <p class="guide">
+          先看系统该查询、澄清还是拒答，再核对月份、指标、订单、地区与结果。无法判断时，可以选择“不确定”并说明疑问。
+        </p>
+        <div class="choice-row">
+          <label><input type="radio" required name="label" value="通过" />通过</label>
+          <label><input type="radio" name="label" value="失败" />失败</label>
+          <label><input type="radio" name="label" value="不确定" />不确定</label>
+        </div>
+        <textarea
+          name="reason"
+          placeholder="写下判断依据或不确定的原因"
+          aria-label="判断依据"
+          required
+          maxlength="500"
+        ></textarea>
+        <div class="tools">
+          <small id="notice" role="status"></small><span class="grow"></span
+          ><button class="btn primary" type="submit">保存并继续</button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>

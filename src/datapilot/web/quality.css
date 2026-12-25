@@ -1,0 +1,177 @@
+.scope {
+  margin: 0 0 16px;
+}
+.scope select {
+  max-width: 100%;
+}
+.quality-kpis strong {
+  font-size: 27px;
+}
+.diagnostic .card {
+  display: flex;
+  flex-direction: column;
+}
+.matrix {
+  display: grid;
+  grid-template-columns: minmax(66px, 0.72fr) 1fr 1fr;
+  gap: 8px;
+  align-items: center;
+  text-align: center;
+  padding: 0 22px 22px;
+  font-size: 13px;
+  flex: 1;
+}
+.matrix b {
+  font-weight: 500;
+  color: #61718d;
+}
+.matrixcell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  min-height: 65px;
+  border-radius: 8px;
+  padding: 9px;
+}
+.matrixcell strong {
+  font-size: 23px;
+  font-weight: 600;
+}
+.matrixcell.match {
+  background: #edf4ff;
+  color: #315fc7;
+}
+.matrixcell.miss {
+  background: #fff3eb;
+  color: #c6642b;
+}
+button.matrixcell:hover {
+  box-shadow: inset 0 0 0 1px currentColor;
+}
+.causes {
+  padding: 0 22px 17px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 8px;
+  flex: 1;
+}
+.causebar {
+  display: grid;
+  grid-template-columns: 75px 1fr 35px;
+  width: 100%;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  text-align: left;
+}
+.causebar b {
+  text-align: right;
+}
+.causebar i,
+.causebar em {
+  height: 9px;
+  border-radius: 8px;
+  display: block;
+  background: #eff2f9;
+}
+.traceBox {
+  padding: 14px 16px;
+  margin: 15px 0 22px;
+  background: #f6f9fe;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.traceBox .section {
+  padding: 0;
+  min-height: 28px;
+}
+.traceBox p {
+  font-size: 13px;
+  color: #445774;
+  overflow-wrap: anywhere;
+}
+.pipeline {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  margin: 12px 0;
+}
+.pipeline div {
+  flex: 1;
+  background: white;
+  padding: 10px 4px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+}
+.pipeline svg {
+  color: #a6b2c5;
+}
+summary {
+  cursor: pointer;
+  color: var(--blue);
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+#annotation,
+#judge-request {
+  margin-top: 18px;
+}
+.reviewnote {
+  margin: 15px 0;
+  padding: 14px;
+  background: #f6f9fd;
+  border-radius: 9px;
+  overflow-wrap: anywhere;
+}
+@media (max-height: 820px) {
+  #sidebar a {
+    margin: 3px 0;
+    padding: 10px 14px;
+  }
+  nav small,
+  nav small + a + a + a + small {
+    margin-top: 12px;
+  }
+  footer {
+    padding-top: 16px;
+  }
+}
+@media (max-width: 600px) {
+  .pipeline {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .pipeline svg {
+    display: none;
+  }
+  .matrix {
+    gap: 5px;
+    padding: 0 10px 16px;
+  }
+  .matrixcell {
+    gap: 4px;
+    flex-direction: column;
+    font-size: 11px;
+  }
+  .matrixcell strong {
+    font-size: 18px;
+  }
+  .causes {
+    min-height: 170px;
+  }
+  .quality-kpis strong {
+    font-size: 23px;
+  }
+  .quality-kpis small {
+    font-size: 11px;
+  }
+  .quality-kpis .line {
+    font-size: 12px;
+    gap: 5px;
+  }
+}

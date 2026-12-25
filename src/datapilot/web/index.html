@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DataPilot · 评测工作台</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/quality.css" />
+    <link rel="stylesheet" href="/experiment.css" />
+    <link rel="stylesheet" href="/audit.css" />
+    <script src="/audit.js" defer></script>
+    <script src="/experiment.js" defer></script>
+    <script src="/quality.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <aside id="sidebar">
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
+          <path fill="#77dbff" d="M2 22 33 3 21 34 15 23Z" />
+          <path fill="#347aff" d="M2 22 33 3 15 23Z" />
+          <path fill="#d4f8ff" d="M15 23 33 3 11 20Z" />
+          <path fill="#5089ff" d="m15 23-1 8 4-3Z" /></svg
+        >DataPilot
+      </div>
+      <nav id="nav"></nav>
+      <footer>
+        <a href="/docs" target="_blank" rel="noopener" id="docs">API 文档</a>
+        <div class="local">
+          <span class="light"></span>
+          <div>本地工作区<small>DataPilot v1.3</small></div>
+        </div>
+      </footer>
+    </aside>
+    <div id="shade" data-do="menu"></div>
+    <div class="shell">
+      <header>
+        <button id="burger" data-do="menu" aria-label="切换导航">☰</button>
+        <span class="crumb">评测工作台</span><i> / </i><b id="here">评测总览</b>
+        <div class="grow"></div>
+        <button id="refresh" data-do="refresh" aria-label="刷新数据" title="刷新数据"></button>
+        <button class="btn" data-do="export" id="export">导出报告</button>
+        <button class="btn primary" data-do="new" id="new">新建评测</button>
+      </header>
+      <main id="root"><div class="empty">正在读取本地评测数据…</div></main>
+    </div>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

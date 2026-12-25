@@ -1,0 +1,208 @@
+.audit-tabs {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 0 0 19px;
+  border-bottom: 1px solid #e0e6f0;
+  flex-wrap: wrap;
+}
+.audit-tabs button {
+  padding: 8px 0 12px;
+  color: #576887;
+  border-bottom: 3px solid transparent;
+  font-weight: 500;
+}
+.audit-tabs button.active {
+  color: var(--blue);
+  border-color: currentColor;
+}
+.audit-tabs small {
+  margin-left: auto;
+}
+.audit-bars {
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: column;
+  flex: 1;
+  padding: 0 24px 18px;
+  gap: 12px;
+}
+.audit-bars .line {
+  font-size: 13px;
+}
+.audit-bars b {
+  margin-left: auto;
+}
+.a-bar {
+  height: 8px;
+  border-radius: 8px;
+  background: #eef2fa;
+  margin-top: 8px;
+}
+.a-bar div {
+  height: 100%;
+  border-radius: 8px;
+}
+.votechip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 115px;
+  font-size: 12px;
+}
+.votechip + .votechip {
+  margin-top: 4px;
+}
+.votechip .tag {
+  font-size: 11px;
+  padding: 2px 7px;
+}
+.blind main {
+  max-width: 1000px;
+  padding-top: 20px;
+}
+.blind header b:first-child {
+  font-size: 20px;
+  color: #205ae6;
+}
+.blind header b:last-child {
+  color: #205ae6;
+  background: #eef3ff;
+  border-radius: 6px;
+  padding: 5px 10px;
+}
+.blind-toolbar {
+  margin-bottom: 14px;
+}
+.blind-body {
+  padding: 22px 26px;
+  margin-bottom: 16px;
+}
+.blind-body h1 {
+  font-size: 21px;
+  margin: 9px 0 20px;
+}
+.blind-body .answers section {
+  padding: 16px;
+  background: #f5f8fd;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+.answers section > b {
+  color: #4365b4;
+}
+.answers h3 {
+  margin: 10px 0 4px;
+  font-size: 16px;
+}
+.answers p {
+  margin: 5px 0 12px;
+  color: #4c607f;
+}
+.answers table {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.answers td,
+.answers th {
+  padding: 8px 10px;
+}
+.answers td:last-child {
+  font-size: 15px;
+  font-weight: 600;
+}
+.answers td:last-child,
+.answers th:last-child {
+  text-align: right;
+}
+.guide,
+.blind-body details p {
+  color: #586b87;
+  font-size: 13px;
+}
+.choice-row {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+.choice-row label {
+  flex: 1;
+  border-radius: 8px;
+  border: 1px solid #dfe5ef;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.choice-row label:has(input:checked) {
+  color: var(--blue);
+  border-color: var(--blue);
+  background: #eff5ff;
+}
+.choice-row input {
+  min-height: 0;
+  margin: 0;
+  accent-color: #396fff;
+}
+.blind textarea {
+  margin-bottom: 14px;
+  min-height: 72px;
+}
+.blind details {
+  margin: 10px 0 0;
+}
+.blind summary {
+  margin: 0;
+}
+#arbitrate {
+  padding-top: 16px;
+}
+@media (max-width: 700px) {
+  .audit-tabs {
+    gap: 10px 16px;
+  }
+  .audit-tabs small {
+    margin: 0 0 8px;
+  }
+  .audit-bars {
+    padding-inline: 14px;
+  }
+  .blind-body {
+    padding: 15px;
+  }
+  .blind header {
+    font-size: 12px;
+  }
+  .blind header b:first-child {
+    font-size: 16px;
+  }
+  .blind-toolbar {
+    gap: 6px;
+  }
+  .blind-toolbar select {
+    max-width: 48vw;
+  }
+  .blind-body h1 {
+    font-size: 18px;
+  }
+}
+@media (max-height: 820px) {
+  #sidebar nav a {
+    padding-block: 7px;
+    margin-block: 3px;
+  }
+  #sidebar nav small {
+    margin: 10px 16px 7px;
+  }
+  #sidebar .brand {
+    height: 64px;
+  }
+  footer {
+    padding-block: 10px;
+  }
+}
